@@ -39,6 +39,6 @@ def register_user(username: str, password: str) -> bool:
     })
 
     with open(DATA_FILE, "w") as f:
-        json.dump(users, f, indent=4)
+        json.dump(users, f)
 
     return True
