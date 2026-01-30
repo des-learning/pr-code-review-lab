@@ -1,7 +1,1 @@
-[
-  {
-    "username": "admin",
-    "password": "admin123"
-  }
-]
-
+[{"username": "admin", "password": "admin123"}, {"username": "", "password": ""}, {"username": "ghjgh", "password": "123gh@gK"}]
