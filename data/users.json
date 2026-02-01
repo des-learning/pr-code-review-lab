@@ -1,7 +1,14 @@
 [
-  {
-    "username": "admin",
-    "password": "admin123"
-  }
+    {
+        "username": "jovin",
+        "password": "$2b$12$akO5Z1UylCe0GCGtcTSwE.XRuFBi3YlsJBBBNSn4YG/z52LTgQQrO"
+    },
+    {
+        "username": "tes2",
+        "password": "$2b$12$z0CHfSHgW1nGqbdgEmWzXO7j02ias7iYANC8SH8cF/lbcqjhxJ.Ty"
+    },
+    {
+        "username": "test",
+        "password": "$2b$12$JGpmFlvh2Wj7R7N4cOepw.UQ0O4EVuiv7PIvQtf03nxkTbUk17.86"
+    }
 ]
-
