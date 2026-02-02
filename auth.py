@@ -6,8 +6,9 @@ def login(username, password):
     with open("data/users.json") as f:
         users = json.load(f)
 
-    for u in users:
-        if u["username"] == username and u["password"] == password:
+    for username in users:
+        if username ["username"] == username and username ["password"] == password:
             return "LOGIN SUCCESS"
 
     return "LOGIN FAILED"
+
